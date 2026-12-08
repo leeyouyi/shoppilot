@@ -1,0 +1,71 @@
+// 將程式中原有的 icon-* class 對應到 bootstrap-icons（MIT），不需修改元件程式碼
+$sp-icon-map: (
+  "Search": "search",
+  "Supplier-management": "shop",
+  "Vendor": "building",
+  "Write": "pencil-square",
+  "arrow-left": "arrow-left",
+  "arrow-right": "arrow-right",
+  "authority-line": "shield-lock",
+  "bill": "receipt",
+  "check": "check-lg",
+  "checkmark-circle": "check-circle-fill",
+  "chevron-down": "chevron-down",
+  "chevron-left": "chevron-left",
+  "chevron-right": "chevron-right",
+  "chevron-up": "chevron-up",
+  "clipboard": "megaphone",
+  "cross": "x-lg",
+  "download": "download",
+  "edit": "pencil",
+  "exit-up": "box-arrow-up-right",
+  "eye-2": "eye",
+  "file-add": "file-earmark-plus",
+  "first-page": "chevron-double-left",
+  "hide": "eye-slash",
+  "history": "clock-history",
+  "home": "speedometer2",
+  "honor": "award",
+  "ico-shortage": "arrow-return-left",
+  "info": "info-circle",
+  "key": "key",
+  "last-page": "chevron-double-right",
+  "link": "clock-history",
+  "list": "list-ul",
+  "lock": "lock",
+  "logout": "box-arrow-right",
+  "menu": "list",
+  "paperclip": "paperclip",
+  "pass-card": "person-badge",
+  "people": "people",
+  "plus": "plus-lg",
+  "profile": "person-vcard",
+  "redo": "arrow-counterclockwise",
+  "sad": "emoji-frown",
+  "search-form": "card-checklist",
+  "store": "shop-window",
+  "subsidy": "cash-coin",
+  "sync": "arrow-repeat",
+  "trash": "trash3",
+  "user-circle": "person-circle",
+);
+
+[class^="icon-"]::before,
+[class*=" icon-"]::before {
+  display: inline-block;
+  font-family: bootstrap-icons !important;
+  font-style: normal;
+  font-weight: normal !important;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  vertical-align: -0.125em;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@each $name, $bi in $sp-icon-map {
+  .icon-#{$name}::before {
+    content: map-get($bootstrap-icons-map, $bi);
+  }
+}

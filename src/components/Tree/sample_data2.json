@@ -1,0 +1,100 @@
+[
+  {
+    "id": 2,
+    "parent": 0,
+    "droppable": true,
+    "text": "管理模組",
+    "data": { "oriTitle": "管理模組", "nameOrder": 1 }
+  },
+  {
+    "id": 3,
+    "parent": 2,
+    "droppable": false,
+    "text": "部門權限管理",
+    "data": { "oriTitle": "部門權限管理", "nameOrder": 1 }
+  },
+  {
+    "id": 4,
+    "parent": 2,
+    "droppable": false,
+    "text": "個人權限管理",
+    "data": { "oriTitle": "個人權限管理", "nameOrder": 2 }
+  },
+  {
+    "id": 5,
+    "parent": 2,
+    "droppable": false,
+    "text": "選單管理",
+    "data": { "oriTitle": "選單管理", "nameOrder": 3 }
+  },
+  {
+    "id": 6,
+    "parent": 0,
+    "droppable": true,
+    "text": "規費模組",
+    "data": { "oriTitle": "規費模組", "nameOrder": 2 }
+  },
+  {
+    "id": 15,
+    "parent": 7,
+    "droppable": false,
+    "text": "刪除",
+    "data": { "oriTitle": "刪除", "nameOrder": 4 }
+  },
+  {
+    "id": 7,
+    "parent": 6,
+    "droppable": true,
+    "text": "規費繳款單管理",
+    "data": { "oriTitle": "規費繳款單管理", "nameOrder": 1 }
+  },
+  {
+    "id": 12,
+    "parent": 7,
+    "droppable": false,
+    "text": "查覽",
+    "data": { "oriTitle": "查覽", "nameOrder": 1 }
+  },
+  {
+    "id": 13,
+    "parent": 7,
+    "droppable": false,
+    "text": "新增",
+    "data": { "oriTitle": "新增", "nameOrder": 2 }
+  },
+  {
+    "id": 14,
+    "parent": 7,
+    "droppable": false,
+    "text": "編輯",
+    "data": { "oriTitle": "編輯", "nameOrder": 3 }
+  },
+  {
+    "id": 8,
+    "parent": 6,
+    "droppable": false,
+    "text": "規費科目管理",
+    "data": { "oriTitle": "規費科目管理", "nameOrder": 2 }
+  },
+  {
+    "id": 9,
+    "parent": 6,
+    "droppable": false,
+    "text": "一般規費項目管理",
+    "data": { "oriTitle": "一般規費項目管理", "nameOrder": 3 }
+  },
+  {
+    "id": 10,
+    "parent": 6,
+    "droppable": false,
+    "text": "檢驗規費項目",
+    "data": { "oriTitle": "檢驗規費項目", "nameOrder": 4 }
+  },
+  {
+    "id": 11,
+    "parent": 6,
+    "droppable": false,
+    "text": "收費基準表管理",
+    "data": { "oriTitle": "收費基準表管理", "nameOrder": 5 }
+  }
+]

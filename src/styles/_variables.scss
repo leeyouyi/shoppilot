@@ -1,0 +1,47 @@
+// ShopPilot 自訂配色（teal + amber），與原系統藍色系做區隔
+$sp-primary: #0f766e;
+$sp-primary-600: #0d9488;
+$sp-primary-50: #f0fdfa;
+$sp-primary-100: #ccfbf1;
+$sp-accent: #f59e0b;
+$sp-ink: #0f172a;
+$sp-text: #334155;
+$sp-muted: #64748b;
+$sp-line: #e2e8f0;
+$sp-bg: #f6f7f9;
+$sp-surface: #ffffff;
+$sp-danger: #e11d48;
+$sp-success: #16a34a;
+$sp-sidebar: #0b2724;
+$sp-radius: 12px;
+$sp-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.05);
+
+// 覆寫 Bootstrap 4 變數
+$primary: $sp-primary;
+$secondary: #64748b;
+$success: $sp-success;
+$danger: $sp-danger;
+$warning: $sp-accent;
+$info: #0284c7;
+$body-bg: $sp-bg;
+$body-color: $sp-text;
+$border-color: $sp-line;
+$border-radius: 8px;
+$border-radius-lg: 10px;
+$border-radius-sm: 6px;
+$font-family-sans-serif: "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+$font-size-base: 0.9375rem;
+$headings-color: $sp-ink;
+$input-border-color: #cbd5e1;
+$input-focus-border-color: $sp-primary-600;
+$input-btn-focus-color: rgba($sp-primary-600, 0.2);
+$custom-control-indicator-checked-bg: $sp-primary;
+$custom-control-indicator-checked-border-color: $sp-primary;
+$table-accent-bg: #f8fafc;
+$table-border-color: $sp-line;
+$modal-content-border-radius: 14px;
+$toast-max-width: 420px;
+$nav-tabs-link-active-color: $sp-primary;
+$link-color: $sp-primary;
+$enable-shadows: false;
+$enable-responsive-font-sizes: false;

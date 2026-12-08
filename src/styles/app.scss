@@ -1,0 +1,13 @@
+// ShopPilot 樣式入口：Bootstrap 4.6（MIT）+ bootstrap-icons（MIT）+ 自寫 SCSS
+@import "variables";
+@import "bootstrap/scss/bootstrap";
+
+$bootstrap-icons-font-dir: "../../node_modules/bootstrap-icons/font/fonts";
+@import "bootstrap-icons/font/bootstrap-icons";
+
+@import "react-datepicker/dist/react-datepicker";
+
+@import "icons";
+@import "layout";
+@import "components";
+@import "pages";

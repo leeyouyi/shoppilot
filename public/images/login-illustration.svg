@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 300" role="img" aria-label="商家後台示意圖">
+  <rect x="20" y="24" width="440" height="252" rx="18" fill="#ffffff" fill-opacity=".12" stroke="#ffffff" stroke-opacity=".35"/>
+  <rect x="20" y="24" width="440" height="40" rx="18" fill="#ffffff" fill-opacity=".14"/>
+  <circle cx="46" cy="44" r="6" fill="#fda4af"/><circle cx="66" cy="44" r="6" fill="#fcd34d"/><circle cx="86" cy="44" r="6" fill="#86efac"/>
+  <rect x="40" y="84" width="120" height="70" rx="12" fill="#ffffff" fill-opacity=".9"/>
+  <rect x="54" y="98" width="52" height="8" rx="4" fill="#99f6e4"/>
+  <rect x="54" y="116" width="80" height="16" rx="5" fill="#0f766e"/>
+  <rect x="180" y="84" width="120" height="70" rx="12" fill="#ffffff" fill-opacity=".9"/>
+  <rect x="194" y="98" width="52" height="8" rx="4" fill="#fde68a"/>
+  <rect x="194" y="116" width="64" height="16" rx="5" fill="#b45309"/>
+  <rect x="320" y="84" width="120" height="70" rx="12" fill="#ffffff" fill-opacity=".9"/>
+  <rect x="334" y="98" width="52" height="8" rx="4" fill="#fecdd3"/>
+  <rect x="334" y="116" width="40" height="16" rx="5" fill="#be123c"/>
+  <rect x="40" y="172" width="260" height="88" rx="12" fill="#ffffff" fill-opacity=".9"/>
+  <polyline points="56,240 92,222 128,230 164,200 200,208 236,186 280,192" fill="none" stroke="#0f766e" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="56,248 92,240 128,244 164,228 200,232 236,220 280,224" fill="none" stroke="#5eead4" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="320" y="172" width="120" height="88" rx="12" fill="#ffffff" fill-opacity=".9"/>
+  <circle cx="380" cy="216" r="28" fill="none" stroke="#e2e8f0" stroke-width="12"/>
+  <circle cx="380" cy="216" r="28" fill="none" stroke="#0f766e" stroke-width="12" stroke-dasharray="110 176" transform="rotate(-90 380 216)"/>
+  <circle cx="380" cy="216" r="28" fill="none" stroke="#f59e0b" stroke-width="12" stroke-dasharray="40 176" stroke-dashoffset="-110" transform="rotate(-90 380 216)"/>
+</svg>
